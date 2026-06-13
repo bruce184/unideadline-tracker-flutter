@@ -1,0 +1,15 @@
+{
+  "name": "unideadline-tracker-flutter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal UniDeadline Tracker monorepo: Flutter app, Express API, Supabase database/auth.",
+  "scripts": {
+    "dev:server": "npm run dev --prefix server",
+    "start:server": "npm start --prefix server",
+    "install:server": "npm install --prefix server",
+    "flutter:pub-get": "flutter pub get --directory app",
+    "flutter:auto": "powershell -ExecutionPolicy Bypass -File scripts/flutter_run.ps1 auto",
+    "flutter:web": "powershell -ExecutionPolicy Bypass -File scripts/flutter_run.ps1 chrome",
+    "flutter:android": "powershell -ExecutionPolicy Bypass -File scripts/flutter_run.ps1 android"
+  }
+}
